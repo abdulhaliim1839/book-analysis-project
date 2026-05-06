@@ -1,0 +1,10 @@
+
+---
+
+# 4️⃣ requirements.txt
+
+```txt id="m09lzu"
+pandas
+matplotlib
+seaborn
+scikit-learn

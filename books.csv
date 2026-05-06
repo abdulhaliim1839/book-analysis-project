@@ -1,0 +1,11 @@
+book_id,book_name,writer_name,total_versions,bangla_price,english_price,discount_percent
+B101,Python Basics,Hasan Ali,2,350,500,10
+B102,C,Karim Ahmed,3,450,650,15
+B103,C++,Rahim Uddin,2,550,800,20
+B104,HTML,Nusrat Jahan,1,300,450,5
+B105,JavaScript,Sabbir Khan,4,600,900,25
+B106,CSS,Arif Hossain,2,700,1000,12
+B107,Bootstrap,Abdul Halim,1,250,400,8
+B108,Data Structures,Tanvir Islam,3,650,950,18
+B109,C#,Shakil Ahmed,2,500,750,14
+B110,AI and Future,Rafsan Chowdhury,2,580,850,22
