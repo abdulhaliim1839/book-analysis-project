@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # Load dataset
-df = pd.read_csv("books.csv")
+df = pd.read_csv("Data/books.csv")
 
 print("===== First 5 Rows =====")
 print(df.head())
@@ -75,7 +75,7 @@ plt.title("Bangla Book Price Analysis")
 
 plt.tight_layout()
 
-plt.savefig("chart1_book_price.png")
+plt.savefig("Output/chart1_book_price.png")
 
 plt.show()
 
@@ -95,7 +95,7 @@ plt.title("English Book Price Analysis")
 
 plt.tight_layout()
 
-plt.savefig("chart2_english_price.png")
+plt.savefig("Output/chart2_english_price.png")
 
 plt.show()
 # -----------------------------
@@ -128,7 +128,7 @@ plt.legend()
 
 plt.tight_layout()
 
-plt.savefig("chart3_price_comparison.png")
+plt.savefig("Output/chart3_price_comparison.png")
 
 plt.show()
 
@@ -150,7 +150,7 @@ plt.title("Bangla Price vs Discount")
 
 plt.tight_layout()
 
-plt.savefig("chart4_discount.png")
+plt.savefig("Output/chart4_discount.png")
 
 plt.show()
 
@@ -176,7 +176,7 @@ plt.title("Correlation Heatmap")
 
 plt.tight_layout()
 
-plt.savefig("chart5_heatmap.png")
+plt.savefig("Output/chart5_heatmap.png")
 
 plt.show()
 
